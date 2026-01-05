@@ -1,8 +1,8 @@
 
 // Note: You must set SUPABASE_URL and SUPABASE_ANON_KEY in your environment/IDX settings
 // For the demo, we will check if they exist, otherwise fallback to mock behavior
-const SUPABASE_URL = (process.env.SUPABASE_URL || 'https://your-project.supabase.co');
-const SUPABASE_ANON_KEY = (process.env.SUPABASE_ANON_KEY || 'your-anon-key');
+const SUPABASE_URL = (process.env.SUPABASE_URL || 'https://gbgsfblmvmtpyigzknpp.supabase.co');
+const SUPABASE_ANON_KEY = (process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdiZ3NmYmxtdm10cHlpZ3prbnBwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc0MjQyMTgsImV4cCI6MjA4MzAwMDIxOH0.A72a-9Hhtbd_iUnP4Ta-dMK5IK-TN_CFnxbpPPecaks');
 
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.39.7';
 
