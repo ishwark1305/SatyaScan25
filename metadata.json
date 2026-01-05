@@ -1,0 +1,8 @@
+{
+  "name": "SatayScan",
+  "description": "An AI-powered platform to detect scams and fake news with a futuristic glassmorphic UI, featuring automatic URL scanning and WhatsApp verification workflows.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
